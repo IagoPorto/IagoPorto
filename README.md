@@ -12,7 +12,7 @@ I'm a **Software Engineer & Product Owner** based in Spain. I ship end-to-end fe
 
 ## Portfolio
 
-Check out my **[portfolio](https://iagoporto.github.io/portfolio/)**. It's server-rendered React, scores 100 across Lighthouse, and has a spinning 3D rubber duck. 🦆
+Check out my **[portfolio](https://iagoporto.com)**. It's server-rendered React and has a spinning 3D rubber duck. 🦆
 
 ## Let's build something
 
