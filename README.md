@@ -17,10 +17,7 @@ Check out my **[portfolio](https://iagoporto.com)**. It's server-rendered React 
 ## My year in code
 
 <a href="https://wrapped.iagoporto.com/u/IagoPorto">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://wrapped.iagoporto.com/u/IagoPorto.svg?theme=night">
-    <img alt="Iago Porto's year in code, charted as a star map" src="https://wrapped.iagoporto.com/u/IagoPorto.svg" width="480" height="180">
-  </picture>
+  <img alt="Iago Porto's year in code, charted as a star map" src="https://wrapped.iagoporto.com/u/IagoPorto.svg" width="480" height="180">
 </a>
 
 Charted by **[Git Wrapped](https://wrapped.iagoporto.com)**, a side project of mine that draws your GitHub year as a 3D celestial atlas. Try it with your username! ✨
