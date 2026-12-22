@@ -14,6 +14,10 @@ I'm a **Software Engineer & Product Owner** based in Spain. I ship end-to-end fe
 
 Check out my **[portfolio](https://iagoporto.com)**. It's server-rendered React and has a spinning 3D rubber duck. 🦆
 
+## Projects
+
+- 📚 **[Anaquel](https://anaquel.iagoporto.com)**: your epubs on a real bookcase. A self-hosted ebook library where every book gets an invented spine and cover, and opens to download, convert or send to your Kindle. ([code](https://github.com/IagoPorto/anaquel))
+
 ## My year in code
 
 <a href="https://wrapped.iagoporto.com/u/IagoPorto">
